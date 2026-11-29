@@ -10,8 +10,8 @@
 // of their number range, so deleting them leaves a gap there.
 // Reads ABANINJA_API_TOKEN from the environment or .env. Never prints it.
 import { existsSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { Client } from "@modelcontextprotocol/sdk/client/index.js";
-import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js";
+import { Client } from "@modelcontextprotocol/client";
+import { StdioClientTransport } from "@modelcontextprotocol/client/stdio";
 
 const TEST_NAME = "ZZ-Test abaninja-mcp";
 const ACCOUNT = "/accounts/{accountUuid}";
